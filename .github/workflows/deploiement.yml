@@ -21,4 +21,3 @@ jobs:
            ls -al target
            ./mvnw clean package spring-boot:repackage -Dmaven.test.skip=true
            ls -al target
-21
